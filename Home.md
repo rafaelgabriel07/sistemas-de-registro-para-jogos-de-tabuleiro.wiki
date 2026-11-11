@@ -9,4 +9,5 @@ Wiki dedicada para o projeto de Sistema de Registro para Jogos de Tabuleiro
 
 **Período:** 2026.2
 
-[[Nome-da-Pagina]]
+- [[Descrição informal do sistema]]
+- [[Descrição informal do sistema]]
