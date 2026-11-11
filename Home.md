@@ -1,1 +1,2 @@
-Welcome to the sistemas-de-registro-para-jogos-de-tabuleiro wiki!
+Wiki dedicada para o projeto de Sistema de Registro para Jogos de Tabuleiro
+
