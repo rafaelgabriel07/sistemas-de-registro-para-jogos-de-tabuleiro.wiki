@@ -10,4 +10,4 @@ Wiki dedicada para o projeto de Sistema de Registro para Jogos de Tabuleiro
 **Período:** 2026.2
 
 - [[Descrição informal do sistema]]
-- [[Descrição informal do sistema]]
+- [[Pirâmide do Valor B2B, B2C]]
