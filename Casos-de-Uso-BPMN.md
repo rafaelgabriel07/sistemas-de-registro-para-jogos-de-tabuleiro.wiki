@@ -4,7 +4,7 @@ Para detalhar o comportamento dos dois maiores casos de uso do **Sistema de Regi
 
 ### 1. Salvar e Retomar Partida em Andamento
 
-Este fluxo modela o ciclo completo de registro de uma partida interrompida, desde a **seleção do jogo** (para carregamento dos componentes específicos) e definição do estado geral da mesa até o convite de amigos com conta no aplicativo e **convidados sem conta** (via link). O diagrama evidencia o registro simultâneo de cartas e recursos com opção de **sigilo individual**, a espera pela retomada da sessão, o envio de informações sigilosas por **e-mail** aos convidados e o registro final no histórico dos usuários.
+Este fluxo modela o ciclo completo de registro de uma partida interrompida, desde a seleção do jogo (para carregamento dos componentes específicos) e definição do estado geral da mesa até o convite de amigos com conta no aplicativo e convidados sem conta (via link). O diagrama evidencia o registro simultâneo de cartas e recursos com opção de sigilo individual, a espera pela retomada da sessão, o envio de informações sigilosas por e-mail aos convidados e o registro final no histórico dos usuários.(Caso não seja possível visualizar pelas imagens abaixo, o PNG está no repositório deste projeto)
 
 <img width="3080" height="990" alt="diagram" src="https://github.com/user-attachments/assets/8556f2bc-64c1-4ae4-bd81-975569ee7dd7" />
 
