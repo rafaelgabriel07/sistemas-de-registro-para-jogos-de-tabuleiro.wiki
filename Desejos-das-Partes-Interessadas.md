@@ -14,11 +14,11 @@
  
 | Desejo | MoSCoW | Justificativa |
 |---|:---:|---|
-| Dar uma nota de 1 a 5 a um jogo da própria coleção, podendo alterá-la depois | **Must** | É a base das avaliações que os compradores consultam |
-| Classificar de 1 a 5 a dificuldade e o peso de sorte, estratégia e raciocínio lógico de um jogo, e escrever um comentário de até 1000 caracteres visível para a comunidade | **Must** | É a proposta central do app e a origem dos filtros do catálogo |
-| Ver a própria estante ranqueada pelas notas, pela dificuldade ou por um fator da dinâmica | **Should** | Está na descrição do sistema, mas o app funciona sem ela se as notas já estiverem registradas |
-| Editar ou excluir uma resenha já publicada | **Should** | Dá controle ao avaliador sobre o que é público; não impede o uso principal |
-| Saber quantas pessoas acharam sua resenha útil | **Could** | Incentiva boas resenhas, mas é uma função social extra |
+| Avaliar um jogo de sua própria coleção | **Must** | É a base das avaliações que os compradores consultam |
+| Classificar um jogo de acordo com sua dificuldade, peso de sorte, estratégia e raciocínio lógico, podendo também escrever um comentário para a comunidade | **Must** | É a proposta central do app e a origem dos filtros do catálogo |
+| Ver a própria biblioteca ranqueada pelo filtros escolhidos | **Should** | Está na descrição do sistema, mas o app funciona sem essa busca por filtros |
+| Editar ou excluir uma avaliação já publicada | **Should** | Dá liberdade ao avaliador sobre o que é público, mas não impede o uso principal |
+| Saber quantas pessoas acharam sua resenha útil | **Could** | Incentiva os usuários a avaliarem, mas é uma função social extra |
  
 ## Compradores
  
