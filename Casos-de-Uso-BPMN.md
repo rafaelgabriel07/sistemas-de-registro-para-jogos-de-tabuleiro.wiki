@@ -14,6 +14,6 @@ Este fluxo modela o ciclo completo de registro de uma partida interrompida, desd
 
 ### 2. Explorar Catálogo, Avaliar Jogos e Realizar Curadoria
 
-Este fluxo detalha a jornada de busca no catálogo com **filtros combináveis** (categoria, dificuldade e pesos de sorte, estratégia e raciocínio lógico), a visualização da página de avaliações do título, a inserção na lista de desejos ou na coleção pessoal e a publicação de **notas e resenhas** pela comunidade. Também contempla o caminho alternativo de **cadastro de jogos customizados** e o processo de **curadoria pelo Administrador** para aprovação de novos títulos na base pública.
+Este fluxo detalha a jornada de busca no catálogo com **filtros combináveis** (categoria, dificuldade e pesos de sorte, estratégia e raciocínio lógico), a visualização da página de avaliações do título, a inserção na lista de desejos ou na coleção pessoal e a publicação de **notas e resenhas** pela comunidade. Também contempla o caminho alternativo de **cadastro de jogos customizados** e o processo de **curadoria pelo Administrador** para aprovação de novos títulos na base pública.(Caso não seja possível visualizar pelas imagens abaixo, o PNG está no repositório deste projeto)
+<img width="2030" height="790" alt="diagrama_catalogo_avaliacao" src="https://github.com/user-attachments/assets/b16de128-3fef-407c-b1b7-38e7db37fa3e" />
 
-![Fluxograma BPMN - Catálogo, Avaliação e Curadoria](LINK_DO_SEU_PNG_2)
