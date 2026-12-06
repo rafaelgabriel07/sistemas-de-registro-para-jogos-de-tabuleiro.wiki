@@ -1,14 +1,14 @@
-# Desejo das Partes Interessadas
+# Desejos
 
 ## Jogadores
  
 | Desejo | MoSCoW | Justificativa |
 |---|:---:|---|
-| Cadastrar os jogos da coleção buscando pelo nome na base, sem precisar digitar todas as informações, e criar um jogo customizado quando ele não existir | **Must** | O catálogo da coleção é o núcleo do app; todas as outras funções dependem dele |
-| Registrar uma partida com o jogo, a data, a duração (manual ou cronometrada) e os participantes, sejam eles usuários do app ou convidados sem conta | **Must** | Sem o registro não existem histórico, horas jogadas nem retrospectiva |
-| Salvar o estado de uma partida interrompida (informações gerais da mesa e de cada jogador), podendo marcar informações como sigilosas | **Must** | É o principal diferencial do app frente aos concorrentes |
-| Abrir uma partida salva com as informações exatas do momento da interrupção, editá-la e finalizá-la para que entre no histórico | **Must** | Salvar uma partida não tem valor sem poder retomá-la; as duas funções formam um conjunto |
-| Ver uma retrospectiva anual (jogos mais jogados, horas e partidas no ano) | **Should** | Gera engajamento, mas depende do registro de partidas e só faz sentido depois de meses de uso |
+| Cadastrar um jogo de sua coleção a partir do nome e criar um jogo customizado quando não existir | **Must** | Uma das funções principais do app, grande parte das outras funções depende disso |
+| Registrar uma partida jogada | **Must** | Sem o registro não existem histórico, também uma das principais funções do aplicativo |
+| Salvar partidas interrompidas sem que todos os jogadores tenham cadastro e que as informações confidenciais se mantenham assim | **Must** | Também entra como principais funções do app, sendo um de seus diferenciais  |
+| Abrir uma partida interrompida com as informações exatas do momento da interrupção, editá-la e finalizá-la para que entre no histórico | **Must** | Salvar uma partida não tem valor sem poder retomá-la; as duas funções formam um conjunto |
+| Ver uma retrospectiva anual | **Should** | É uma função interessante e que pode gerar engajamento, mas só faz sentido depois de meses de uso |
  
 ## Avaliador
  
