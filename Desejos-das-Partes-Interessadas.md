@@ -24,19 +24,19 @@
  
 | Desejo | MoSCoW | Justificativa |
 |---|:---:|---|
-| Ver na página do jogo a nota média, a quantidade de avaliações e as resenhas da comunidade antes de comprá-lo | **Must** | É o motivo de o comprador usar o app; sem isso ele não tem objetivo no sistema |
+| Ver na página do jogo a nota média, a quantidade de avaliações e as resenhas da comunidade antes de comprá-lo | **Must** | É o objetivo principal do comprador no app; sem isso ele não tem motivo de usar o app |
 | Acessar o catálogo de jogos do app, com busca por nome | **Must** | Sem catálogo o comprador não encontra o jogo que quer avaliar |
-| Filtrar o catálogo por dificuldade e pelos fatores de sorte, estratégia e raciocínio lógico, combinando filtros | **Should** | Ajuda a descobrir jogos novos; a busca por nome já resolve o caso básico |
+| Realizar uma busca no catálogo através de filtros de dificuldade, fatores de sorte, estratégia e raciocínio lógico, podendo combinar filtros | **Should** | Ajuda descobrir novos jogos, mas a função de busca por nome já soluciona o caso base |
 | Montar uma lista de desejos com os jogos que pretende comprar | **Should** | Faz parte da descrição do sistema, mas não impede o uso principal se ficar para a segunda entrega |
-| Ver o preço do jogo em lojas e comprá-lo dentro do app | **Won't** | A compra acontece fora do app; vender jogos está fora do escopo |
+| Ver o preço do jogo em lojas e comprá-lo dentro do app | **Won't** | A compra acontece fora do app; o aplicativo serve para resenhas e vender jogos está fora do escopo |
  
 ## Desenvolvedores
  
 | Desejo | MoSCoW | Justificativa |
 |---|:---:|---|
-| Receber requisitos claros e priorizados (histórias com critérios de aceitação) | **Must** | Sem isso o time não sabe o que construir nem quando uma história está pronta |
-| Importar a base de jogos de uma fonte pública com API documentada, em vez de cadastrar tudo à mão | **Must** | Viabiliza o cadastro da coleção e o catálogo; montar a base manualmente seria inviável |
-| Usar um único código para iOS e Android (framework multiplataforma) | **Should** | Reduz pela metade o esforço de desenvolvimento e manutenção, mas o app poderia ser feito com dois códigos |
+| Receber requisitos claros e priorizados | **Must** | Sem isso, o time não sabe construir nem por onde começar |
+| Importar a base de jogos, seja por API ou por um banco de dados já montado, em vez de cadastrar tudo à mão | **Must** | Montar a base manualmente é inviável por conta da quantidade de jogos; viabiliza o cadastro da coleção e o catálogo |
+| Usar um framework capaz de buildar o app para iOS e Android | **Should** | Reduz pela metade o esforço de desenvolvimento e manutenção, mas o app poderia ser feito com dois códigos |
 | Ter testes automatizados e integração contínua | **Should** | Diminui erros e retrabalho, mas não é percebido diretamente pelo usuário |
 | Ter uma ferramenta de monitoramento de erros e travamentos em produção | **Could** | Útil depois do lançamento, mas não necessária para a primeira versão |
  
