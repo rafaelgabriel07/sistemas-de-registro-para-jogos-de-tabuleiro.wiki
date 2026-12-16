@@ -9,7 +9,7 @@ Wiki dedicada para o projeto de **Sistema de Registro para Jogos de Tabuleiro**
 
 **Período:** 2026.2
 
-## Páginas do trabalho]
+## Páginas do trabalho
 - [[Descrição informal do sistema]]
 - [Planilha das Partes interessadas](https://docs.google.com/spreadsheets/d/1JsH1cbuijAX6AuCprJZsu34py0z2jhfUmb9d5SAXGOg/edit?gid=1792208243#gid=1792208243)
 - [[Desejos das Partes Interessadas]]
