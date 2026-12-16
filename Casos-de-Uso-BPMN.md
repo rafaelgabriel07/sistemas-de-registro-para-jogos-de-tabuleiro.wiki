@@ -1,3 +1,9 @@
+## Diagrama de Casos de uso do sistema
+
+A seguir está o diagrama de casos de uso para com os principais atores do sistema.
+
+<img width="1351" height="1950" alt="image" src="https://github.com/user-attachments/assets/10622248-31ec-47a7-b6e6-726681319d38" />
+
 ## Modelagem dos Principais Casos de Uso (BPMN)
 
 Para detalhar o comportamento dos dois maiores casos de uso do **Sistema de Registro para Jogos de Tabuleiro**, os fluxos abaixo foram modelados.
